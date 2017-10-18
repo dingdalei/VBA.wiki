@@ -2,4 +2,4 @@
 ｜[Save File Dialog](https://github.com/dingdalei/VBA/wiki/Save-File-Dialog)
 * 文本加工｜[单行写入](https://github.com/dingdalei/VBA/wiki/Write-One-Line-of-Data-to-Text-File)
 ｜[多行写入](https://github.com/dingdalei/VBA/wiki/Write-One-Line-of-Data-to-Text-File)
-* Access | [导Table至文本](https://gist.github.com/dingdalei/e3a0823c16a5c8de962f22b4fe261e84)
+* Access | [导Table至文本](https://gist.github.com/dingdalei/a47f017896d6d7dea87a2bdac88ba8ef)
