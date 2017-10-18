@@ -5,11 +5,11 @@ Sub Example1()
   Open "D:TempTest.txt" For Output As #1
   Write #1, Cells(1, 1)
   Close #1
-End Sub 
-
-［Source](https://gist.github.com/dingdalei/25a66dd8140dd243427290ca54b02012)
-
+End Sub
 ```
+
+[Source](https://gist.github.com/dingdalei/25a66dd8140dd243427290ca54b02012)
+
 The first line checks if the file “D:TempTest.txt” exists. If it doesn’t it will create a file named “Test.txt” at the location ” D:Temp”. If it does exist it will overwrite the file.
 
 ```VBA
