@@ -5,6 +5,7 @@
 ｜[Move_Rename](https://gist.github.com/dingdalei/54eddd34896620bb72bc9a03ad624ed5)
 * Folder｜[Creat](https://gist.github.com/dingdalei/748ca728fd68a9891b719dc278e75501)
 ｜[Copy](https://gist.github.com/dingdalei/40e8ce7acb5dfcad493dce0d9ff43549)
+｜[Copy_Certain_Files](https://gist.github.com/dingdalei/3431d5f5a47740d17753da77a9a94651)
 ｜[Move_Rename](https://gist.github.com/dingdalei/0978930f87cf4cc404aac82f9b7a2484)
 * 文本｜[单行写入](https://github.com/dingdalei/VBA/wiki/Write-One-Line-of-Data-to-Text-File)
 ｜[多行写入](https://github.com/dingdalei/VBA/wiki/Write-One-Line-of-Data-to-Text-File)
