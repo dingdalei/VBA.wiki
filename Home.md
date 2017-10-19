@@ -4,6 +4,8 @@
 ｜[CreatFolder](https://gist.github.com/dingdalei/748ca728fd68a9891b719dc278e75501)
 ｜[Copy](https://gist.github.com/dingdalei/58a4fa9bfee97688b13e2cf3017d84b1)
 ｜[Move & Rename](https://gist.github.com/dingdalei/54eddd34896620bb72bc9a03ad624ed5)
+* Folder｜[CreatFolder](https://gist.github.com/dingdalei/748ca728fd68a9891b719dc278e75501)
+｜[Copy](https://gist.github.com/dingdalei/40e8ce7acb5dfcad493dce0d9ff43549)
 * 文本｜[单行写入](https://github.com/dingdalei/VBA/wiki/Write-One-Line-of-Data-to-Text-File)
 ｜[多行写入](https://github.com/dingdalei/VBA/wiki/Write-One-Line-of-Data-to-Text-File)
 * Access | [导Table至文本](https://gist.github.com/dingdalei/a47f017896d6d7dea87a2bdac88ba8ef)
