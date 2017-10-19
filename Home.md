@@ -2,7 +2,7 @@
 ｜[Save File Dialog](https://github.com/dingdalei/VBA/wiki/Save-File-Dialog)
 ｜[IfFileExist](https://gist.github.com/dingdalei/11f92ad6b374c253332495dc8ebdf260)
 ｜[CreatFolder](https://gist.github.com/dingdalei/748ca728fd68a9891b719dc278e75501)
-* 文本加工｜[单行写入](https://github.com/dingdalei/VBA/wiki/Write-One-Line-of-Data-to-Text-File)
+* 文本｜[单行写入](https://github.com/dingdalei/VBA/wiki/Write-One-Line-of-Data-to-Text-File)
 ｜[多行写入](https://github.com/dingdalei/VBA/wiki/Write-One-Line-of-Data-to-Text-File)
 * Access | [导Table至文本](https://gist.github.com/dingdalei/a47f017896d6d7dea87a2bdac88ba8ef)
 * VBA shell｜[Run an.exe](https://gist.github.com/dingdalei/b76356432a16c19fcba71e7bb911d174)
