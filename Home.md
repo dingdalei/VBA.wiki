@@ -1,6 +1,6 @@
 * 文件｜[Creat](https://github.com/dingdalei/VBA/wiki/%E5%88%9B%E5%BB%BA%E6%96%87%E6%9C%AC%E6%96%87%E4%BB%B6)
 ｜[Save File Dialog](https://github.com/dingdalei/VBA/wiki/Save-File-Dialog)
-｜[IfFileExist](https://gist.github.com/dingdalei/11f92ad6b374c253332495dc8ebdf260)
+｜[IfFileExist](https://github.com/dingdalei/VBA/wiki/IfFileExist)
 ｜[Copy](https://gist.github.com/dingdalei/58a4fa9bfee97688b13e2cf3017d84b1)
 ｜[Move_Rename](https://gist.github.com/dingdalei/54eddd34896620bb72bc9a03ad624ed5)
 ｜[unzip](https://gist.github.com/dingdalei/437ca39cff64d21ef99159f5c1d40a39)
