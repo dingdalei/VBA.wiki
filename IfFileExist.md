@@ -1,5 +1,5 @@
 * FileExist
-1. Function ifFileExist ([code](https://gist.github.com/dingdalei/11f92ad6b374c253332495dc8ebdf260) )
+1. Function ifFileExist ([code](https://gist.github.com/dingdalei/11f92ad6b374c253332495dc8ebdf260))
 ```VBA  
 Function ifFileExist(FileFullName As String) As Boolean
   Dim myFile As Object
