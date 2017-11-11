@@ -15,4 +15,5 @@
 ｜[多行写入](https://github.com/dingdalei/VBA/wiki/Write-One-Line-of-Data-to-Text-File)
 * Access | [导Table至文本](https://gist.github.com/dingdalei/a47f017896d6d7dea87a2bdac88ba8ef)
 * VBA shell｜[Run an.exe](https://gist.github.com/dingdalei/b76356432a16c19fcba71e7bb911d174)
+* ADO Recordset｜[w3school](http://www.w3school.com.cn/ado/ado_ref_recordset.asp)
 * BOC_Rep｜[TextFileGen](https://gist.github.com/dingdalei/8bf15721e4797beed1a99c06de5ec109)
